@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delicious Coffee - Contact Us</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1>Contact Delicious Coffee</h1>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Coffee &amp; Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="site-main">
+    <section class="card-section">
+      <h2>Send Us a Note</h2>
+      <p>Planning a morning meeting, asking about catering, or sharing feedback? Fill out the form below.</p>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Your Contact Details</legend>
+          <div class="field-group">
+            <label for="customer-name">Full Name</label>
+            <input type="text" id="customer-name" name="customer-name" required minlength="2">
+          </div>
+          <div class="field-group">
+            <label for="customer-email">Email Address</label>
+            <input type="email" id="customer-email" name="customer-email" required>
+          </div>
+          <div class="field-group">
+            <label for="customer-phone">Phone Number (optional, e.g., 555-123-4567)</label>
+            <input type="tel" id="customer-phone" name="customer-phone" pattern="[0-9\- ]{7,15}">
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Order or Inquiry</legend>
+          <div class="field-group">
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic" required>
+              <option value="">Choose one</option>
+              <option value="catering">Office Coffee Catering</option>
+              <option value="beans">Whole Bean Question</option>
+              <option value="feedback">Shop Feedback</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+        </fieldset>
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Delicious Coffee. 124 Main Street.</p>
+  </footer>
+</body>
+</html>
