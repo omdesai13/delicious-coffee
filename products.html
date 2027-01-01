@@ -38,12 +38,35 @@
       </figure>
     </section>
     <section class="card-section">
-      <h2>Whole Bean Bags</h2>
-      <p>Take our signature blends home in 12 oz bags for drip makers, pour-overs, or French press.</p>
-    </section>
-  </main>
+    <h2>Whole Bean Bags</h2>
+    <p>Take our signature blends home in 12 oz bags for drip makers, pour-overs, or French press.</p>
+  </section>
+
+  <section class="card-section">
+    <h2>Menu Filter &amp; Drink Favorites</h2>
+    <p>Filter by category and save your go-to drinks or beans for your next visit.</p>
+
+    <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0;">
+      <button type="button" class="filter-btn" data-category="All">All</button>
+      <button type="button" class="filter-btn" data-category="Hot Drinks">Hot Drinks</button>
+      <button type="button" class="filter-btn" data-category="Iced">Iced</button>
+      <button type="button" class="filter-btn" data-category="Pastries">Pastries</button>
+      <button type="button" class="filter-btn" data-category="Beans">Beans</button>
+      <span id="favorites-count" style="margin-left:auto;background:#D88C5A;color:#FFF8F0;padding:6px 14px;border-radius:16px;font-weight:700;">
+        Favorites Saved: 0
+      </span>
+    </div>
+
+    <div id="menu-list"></div>
+
+    <p id="favorites-summary" style="padding:10px 12px;background:#F5EBE0;border:1px solid #D88C5A;border-radius:6px;color:#6B3E26;font-weight:600;">
+      Your Saved Favorites: None yet. Click Save on any item above.
+    </p>
+  </section>
+</main>
   <footer class="site-footer">
     <p>&copy; 2026 Delicious Coffee. Questions? Visit our <a href="contact.html">Contact page</a>.</p>
   </footer>
+  <script src="app.js" defer></script>
 </body>
 </html>
